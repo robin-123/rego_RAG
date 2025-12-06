@@ -1,0 +1,8 @@
+[
+  {
+    "instruction": "Generate a Rego policy", "usecase" : "Create Filter for Parameter Consistency Check", 
+    "response1": "package parameterconsistency.<vendor>\n\ndefault allow:= true\n\nallow if {\ninput.vendor == \"<Vendor>\" \n input.MOType == \"<MOType>\" \n input.<<Attribute><<Operation>><<Value>> \n}",
+    "response2": "package parameterconsistency.<vendor>\n\ndefault allow:= true\n\nallow if {\ninput.vendor == \"<Vendor>\" \ninput.<<Attribute>><<Operation>><<Value>> \n}",
+    "response3": "package cellist\n\ndefault allow := false\n\ncell_obj contains obj if {\ninput.MOType =\"<MOTYPE>\" \nobj := data.<<MOType>>[_]\ninput.<<Fullname>> == obj[\"<Attribute>\"]\n}"
+}
+]

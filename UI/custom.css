@@ -1,0 +1,128 @@
+# Custom CSS for styling
+custom_css = """
+/* Override Gradio's default background styles */
+.gradio-container,
+.gradio-container > *,
+div[data-testid="block-container"],
+.main,
+.app {
+    background-color: #e5e5e5 !important;
+}
+
+/* Target the root container */
+:root {
+    --background-fill-primary: #ffffff !important;
+    --background-fill-secondary: #ffffff !important;
+}
+
+.gradio-container {
+    max-width: 5000px !important;
+    margin: auto !important;
+    background-color: #ffffff !important;
+}
+
+/* Force all container elements to use full width */
+.gradio-container,
+.contain,
+.gr-box,
+.gr-form,
+.gr-panel,
+div[data-testid="block-container"],
+.block-container {
+    max-width: 1800px !important;
+    width: 100% !important;
+}
+
+/* Target the main content area specifically */
+.main > .container-fluid {
+    max-width: 1800px !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+}
+
+/* Submit button styling */
+.btn-primary,
+button[variant="primary"] {
+    background-color: #d3d3d3 !important;
+    border-color: #4CAF50 !important;
+    color: white !important;
+}
+
+.btn-primary:hover,
+button[variant="primary"]:hover {
+    background-color: #d3d3d3 !important;
+    border-color: #45a049 !important;
+}
+
+.gr-button.secondary {
+    background-color: #ffffff !important;
+    color: #ffffff !important;
+    border: none;
+}
+.gr-button.secondary:hover {
+    background-color: #ffffff !important;
+}
+
+
+.header {
+    text-align: center;
+    padding: 1px;
+    background-color: #e5e5e5;
+    color: #000000;
+    border-radius: 1px;
+    margin-bottom: 5px;
+}
+
+.chat-container {
+    border: 1px solid #444444;
+    border-radius: 10px;
+    max-width: 2000px !important;
+    padding: 10px;
+    background-color: #ffffff;
+}
+
+/* Force chatbot background to be grey */
+.chatbot {
+    background-color: #ffffff !important;
+}
+
+.chatbot > div {
+    background-color: #ffffff !important;
+}
+
+
+clear-chat-btn {
+    background-color: #444444 !important;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+clear-chat-btn:hover {
+    background-color: #333333 !important;
+}
+
+
+.input-container {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #333333;
+}
+
+/* Force textbox background to be grey */
+.input-container textarea,
+.input-container input[type="text"] {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+/* Target Gradio textbox specifically */
+div[data-testid="textbox"] > label > textarea,
+div[data-testid="textbox"] textarea {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+"""

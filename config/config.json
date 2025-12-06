@@ -1,0 +1,5 @@
+{
+    "dataset": "dataset/ManagedObjectsParameters.xlsx",
+    "template_file": "dataset/template_v5.json",
+    "aai_dataset" : "dataset/AAI_hierarchy.xlsx"
+}

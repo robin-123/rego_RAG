@@ -1,0 +1,7 @@
+[
+  {
+    "instruction": "Generate a Rego policy", "usecase" : "Create Filter for Parameter Consistency Check",
+    "response1": "package parameterconsistency.<vendor>\n\ndefault allow:= true\n\nallow if {\ninput.vendor == \"<Vendor>\" \n input.MOType == \"<MOType>\" \n input.<<Attribute><<Operation>><<Value>> \n}",
+    "response2": "package parameterconsistency.<vendor>\n\ndefault allow:= true\n\nallow if {\ninput.vendor == \"<Vendor>\" \ninput.<<Attribute>><<Operation>><<Value>> \n}"
+  }
+]
